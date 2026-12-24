@@ -3,7 +3,7 @@
 
 package:
   name: r-genieclust
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b26eaba336aa331d03b18b2b949b975c753204733cf0b7dbc72df14a30fb65ce
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
